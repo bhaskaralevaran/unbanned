@@ -1,0 +1,26 @@
+[
+  {
+    "phone_number": "62812345678",
+    "case": "Perma Hard Lumut",
+    "price": 20000,
+    "timestamp": "2025-08-20T14:32:28.057499"
+  },
+  {
+    "phone_number": "628273029107",
+    "case": "Spam",
+    "price": 5000,
+    "timestamp": "2025-08-20T14:33:03.354548"
+  },
+  {
+    "phone_number": "6281906225980",
+    "case": "Perma Tinjau",
+    "price": 10000,
+    "timestamp": "2025-08-20T14:35:16.223307"
+  },
+  {
+    "phone_number": "6281234567890",
+    "case": "Perma Hard Fresh",
+    "price": 12000,
+    "timestamp": "2025-08-20T14:44:19.337641"
+  }
+]
